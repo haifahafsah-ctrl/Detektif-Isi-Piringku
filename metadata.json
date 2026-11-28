@@ -1,0 +1,6 @@
+{
+  "name": "Detektif Isi Piringku: Misi Menjadi Generasi Sehat!",
+  "description": "Website pembelajaran interaktif IPAS Fase C (Kelas V-VI SD) materi Gizi Seimbang dan Kesehatan Tubuh dengan model pembelajaran DHETIK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
